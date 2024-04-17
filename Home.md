@@ -4,6 +4,7 @@
 * Visualize where in the world these words derived from and the events that transpired for one civilization to adopt language from another
 
 # What is the MVP?
+* Web application
 * Being able to search a word and give an etymology tree in text form
 
 # Nice to have?
